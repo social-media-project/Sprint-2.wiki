@@ -18,6 +18,7 @@ User Story #8: change username
 
 User Story #9: search bar function
 
+User Story #10: No swearing function
  
 
 
