@@ -10,9 +10,9 @@ User Story #4: As someone who loves keeping up to date with my friends' newest p
 
 User Story #5: As a person who is interested in business opportunities including internships and full-time jobs, I need to have the ability to view a customized profile regarding information about each user, so that I can build new and everlasting relationships online, and hopefully gain the necessary skills and tools to significantly benefit my future. This involves creating sections, or tabs of information about each user.
 
-User Story #6: Comment on post ability
+User Story #6: As a delusional and highly opinionated individual I need the ability to comment on other people's tweets to express my unwanted opinions, so users will be able to know exactly what I think about a tweet.
 
-User Story #7: Like a tweet
+User Story #7: As a very kind individual, I need the ability
 
 User Story #8: change username
 
