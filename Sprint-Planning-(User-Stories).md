@@ -18,7 +18,7 @@ User Story #8: As an indecisive individual, I need the ability to change my user
 
 User Story #9: As a journalist, I need to have a search bar so I can quickly be redirected to the many tweets of a user and track down the messages I need to include in my detailed articles and use them as quotes against them.
 
-User Story #10: As a child whose parents are extremely protective, I need the 
+User Story #10: As a child whose parents are extremely protective, I need to ensure them that any vulgar language is not being used on the social media website, so it does not have a bad influence on me, and result in not being able to use the website.
  
 
 
