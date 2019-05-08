@@ -12,13 +12,13 @@ User Story #5: As a person who is interested in business opportunities including
 
 User Story #6: As a delusional and highly opinionated individual I need the ability to comment on other people's tweets to express my unwanted opinions, so users will be able to know exactly what I think about a tweet.
 
-User Story #7: As a very kind individual, I need the ability
+User Story #7: As a very kind individual, I need the ability to like someone's tweet to wholeheartedly display my admiration and appreciation for a tweet so the person knows that the content they tweet is valuable and indispensable. 
 
-User Story #8: change username
+User Story #8: As an indecisive individual, I need the ability to change my username, so the name which is related to my tweets differs according to my thoughts and feelings, so I can passionately express my goals and focuses in life. This would also be useful to protect my privacy, and potentially not use my real name.
 
-User Story #9: search bar function
+User Story #9: As a journalist, I need to have a search bar so I can quickly be redirected to the many tweets of a user and track down the messages I need to include in my detailed articles and use them as quotes against them.
 
-User Story #10: No swearing function
+User Story #10: As a child whose parents are extremely protective, I need the 
  
 
 
