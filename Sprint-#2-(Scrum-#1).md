@@ -3,4 +3,6 @@
 
 <h1> Objectives </h1>
 
-• 
+• Complete user stories concerning the ability for a user to change their biography, allowing visitors to have a brief understanding of who they are and their associations. By changing their bio, they can update their followers on their occupation, or social status, providing a more informative experience among users. 
+
+• Changing your username is a simple user story that will be implemented 
