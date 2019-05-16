@@ -13,7 +13,7 @@
 
 <style>
 
-#stuff {
+.stuff {
 
  color:red
 }
