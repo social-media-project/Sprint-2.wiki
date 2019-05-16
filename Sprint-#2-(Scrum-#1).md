@@ -11,7 +11,7 @@
 
 • The CSS of the website needs to be improved, with simple but important additions to add to the aesthetics and appearance of the social media website. These additions include icons, rounded edges of modules, profiles, and tweets, and unique color schemes involving buttons and text boxes. Although the CSS is not critical during this Sprint, it is absolutely essential the website is warm and welcoming, and a platform which users will gladly spend time on. (Nick)
 
-<img src = https://i.postimg.cc/x8pMrKC3/abstract-3166168-640.png>
+<img src = https://i.postimg.cc/TYHqBX5v/abstract-3166168-640.png>
 
 
 
