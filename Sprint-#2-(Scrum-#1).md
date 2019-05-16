@@ -1,10 +1,23 @@
 <img src = https://i.postimg.cc/W3DkG1nZ/IMG-3134.jpg>
 
 
-<h1> Objectives </h1>
+<h1 id = stuff> Objectives </h1>
 
 • Complete user stories concerning the ability for a user to change their biography, allowing visitors to have a brief understanding of their identity and associations. By changing their bio, they can update their followers on their occupation, or social status, providing a more informative experience among users. With this new functionality added, users will have the unique opportunity to endorse and advertise their products or creations to their followers, growing their following on The Feed, and other social media applications. (Reid)
 
 • Changing your username is a simple user story that will be implemented, which will allow users to update their username if it's archaic, too long, childish, or unoriginal. They will have the ability to represent themselves via this username and change it whenever they like. This is only the beginning of a compelling website, as we hope to make it feature-rich with users having a liberal user experience and many options. (Reid)
 
-• Complete the wiki content, including the objectives and user stories for the second sprint. This includes having a detailed plan containing the journey our product traveled from the first minimum viable product to the second. In addition, the burndown chart must be created and updated with each successive scrum in order to 
+• Complete the wiki content, including the objectives and user stories for the second sprint. This includes having a detailed plan containing the journey our product traveled from the first minimum viable product to the second. In addition, the burndown chart must be created and updated with each successive scrum in order to
+
+
+
+<style>
+
+#stuff {
+
+ color:red
+}
+
+
+
+</style> 
