@@ -7,7 +7,9 @@
 
 • Changing your username is a simple user story that will be implemented, which will allow users to update their username if it's archaic, too long, childish, or unoriginal. They will have the ability to represent themselves via this username and change it whenever they like. This is only the beginning of a compelling website, as we hope to make it feature-rich with users having a liberal user experience and many options. (Reid)
 
-• Complete the wiki content, including the objectives and user stories for the second sprint. This includes having a detailed plan containing the journey our product traveled from the first minimum viable product to the second. In addition, the burndown chart must be created and updated with each successive scrum in order to
+• Complete the wiki content, including the objectives and user stories for the second sprint. This includes having a detailed plan containing the journey our product traveled from the first minimum viable product to the second. In addition, the burndown chart must be created and updated with each successive scrum in order to document a comprehensive journey regarding the completion of user stories, and the complex path we traveled along to reach our ultimate goal.
+
+
 
 
 
