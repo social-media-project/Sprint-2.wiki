@@ -9,7 +9,7 @@
 
 • Complete the wiki content, including the objectives and user stories for the second sprint. This includes having a detailed plan containing the journey our product traveled from the first minimum viable product to the second. In addition, the burndown chart must be created and updated with each successive scrum in order to document a comprehensive journey regarding the completion of user stories, and the complex path we traveled along to reach our ultimate goal. (Nick)
 
-• The CSS of the website needs to be improved, with simple but important additions to add to the aesthetics and appearance of the social media website. These additions include icons, rounded edges of modules, profiles, and tweets, and unique color schemes involving buttons and text boxes. Although the CSS is not critical during this Sprint, it is absolutely essential the website is warm and welcoming, and a platform which users will gladly spend time on.
+• The CSS of the website needs to be improved, with simple but important additions to add to the aesthetics and appearance of the social media website. These additions include icons, rounded edges of modules, profiles, and tweets, and unique color schemes involving buttons and text boxes. Although the CSS is not critical during this Sprint, it is absolutely essential the website is warm and welcoming, and a platform which users will gladly spend time on. (Nick)
 
 
 
