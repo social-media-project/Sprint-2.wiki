@@ -14,7 +14,7 @@
 
 <h1> Scrum Summary </h1>
 
-•  Nick and Reid are now collectively improving the functionality and appearance of their incredible product. They have decided to delegate tasks according to each partner's strengths and weaknesses, to efficiently use our time and effectively complete as many user stories as possible, and in essence, to create the best product possible after six productive scrums. They are using 
+•  Nick and Reid are now collectively improving the functionality and appearance of their incredible product. They have decided to delegate tasks according to each partner's strengths and weaknesses, to efficiently use our time and effectively complete as many user stories as possible, and in essence, to create the best product possible after six productive scrums. They are using valuable resources, such as Mr. Hoel's wise guidance, and the skills learned from their peers. In addition, they have decided to split the work on the website equally, to maximize its features and overall outcome.
 
 
 <img src = https://i.postimg.cc/GhrmrBYk/Screen-Shot-2019-05-16-at-5-11-36-PM.png>
