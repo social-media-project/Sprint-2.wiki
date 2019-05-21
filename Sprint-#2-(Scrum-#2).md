@@ -6,4 +6,7 @@
 
 • Users are now also able to change their username if they personally decide their original is no longer how they want to be portrayed, or known as. This new feature contributes to our idea of making a more liberal user experience with this product. 
 
-• Wiki content has been fully updated, with the first scrum content inputted, including objectives, and a scrum summary. The information provided in the scrum is extremely detailed, allowing our peers to create a similar project while following our step-by-step process to ensure success. The list of user stories has also been updated 
+• Wiki content has been fully updated, with the first scrum content inputted, including objectives, and a scrum summary. The information provided in the scrum is extremely detailed, allowing our peers to create a similar project while following our step-by-step process to ensure success. The list of user stories has also been updated, with some being removed due to time and skill restraints, to fully focus on a select few and perfect them, instead of half-completing a dozen.
+
+
+ 
