@@ -8,5 +8,7 @@
 
 • Wiki content has been fully updated, with the first scrum content inputted, including objectives, and a scrum summary. The information provided in the scrum is extremely detailed, allowing our peers to create a similar project while following our step-by-step process to ensure success. The list of user stories has also been updated, with some being removed due to time and skill restraints, to fully focus on a select few and perfect them, instead of half-completing a dozen.
 
+• CSS has been added to, with simple and diminutive change
+
 
  
