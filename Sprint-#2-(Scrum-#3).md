@@ -8,7 +8,7 @@
 
 • Wiki has been fully updated, with objectives and progress review from all previous scrums added, with highly detailed information included in each section. We do not want our peers to replicate our journey, but rather use it as a form of inspiration, with the borrowing of some ideas that will make an equally awesome product. However, our progress can be recreated, but we recommend you experience your own journey while using the Agile SDLC.
 
-•The code has been debugged, but will most likely be error-heavy 
+•The code has been debugged, but will most likely be error-heavy once we attempt to implement likes, so after this scrum, we must eliminate all errors in the code, to make sure they do not interfere with other added code. Small CSS changes, including the profile picture, username, bio, and registered email appearing on the left, giving users sufficient information to know which account they are on, and personal details. This profile also does nto disappear when scrolling down, to contribute to a more convenient product.
 
 
 
