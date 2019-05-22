@@ -2,19 +2,19 @@
 
 <h1> Review of Progress </h1>
 
-• Reid has been working incessantly to filter out any vulgar language, by not allowing tweets to contain certain rude and inappropriate words. Once an individual has attempted to tweet something vulgar that might verbally harm another user, an alert box will come up, prohibiting that tweet from going public. The tweet module will close, and the user can try again, to come up with a kinder message with appropriate language. This user story also involves the filtering of a combination of words, if users try to use their guile to bypass the system.
+• The pair has been working incessantly to filter out any vulgar language, by not allowing tweets to contain certain rude and inappropriate words. Once an individual has attempted to tweet something vulgar that might verbally harm another user, an alert box will come up, prohibiting that tweet from going public. The tweet module will close, and the user can try again, to come up with a kinder message with appropriate language. This user story also involves the filtering of a combination of words, if users try to use their guile to bypass the system. (Nick + Reid)
 
-• Reid is currently experimenting with a system to like tweets, as this feature is highly difficult to implement. He looks to receive support from his intellectually gifted peers, and Mr. Hoel to swiftly transcend the steep learning curve, and include this intriguing feature into our product. By not choosing to work alone, Reid has already done himself a favor, 
+• Reid is currently experimenting with a system to like tweets, as this feature is highly difficult to implement. He looks to receive support from his intellectually gifted peers, and Mr. Hoel to swiftly transcend the steep learning curve, and include this intriguing feature into our product. By not choosing to work alone, Reid has already done himself a favor, by effectively using his resources to fulfill the main goal of making the website feature-rich.
 
-• Wiki has been fully updated, with objectives and progress review from all previous scrums added, with highly detailed information included in each section. We do not want our peers to replicate our journey, but rather use it as a form of inspiration, with the borrowing of some ideas that will make an equally awesome product. However, our progress can be recreated, but we recommend you experience your own journey while using the Agile SDLC.
+• Wiki has been fully updated, with objectives and progress review from all previous scrums added, with highly detailed information included in each section. We do not want our peers to replicate our journey, but rather use it as a form of inspiration, with the borrowing of some ideas that will make an equally awesome product. However, our progress can be recreated, but we recommend you experience your own journey while using the Agile SDLC. (Nick)
 
 •The code has been debugged, but will most likely be error-heavy once we attempt to implement likes, so after this scrum, we must eliminate all errors in the code, to make sure they do not interfere with other added code. Small CSS changes, including the profile picture, username, bio, and registered email appearing on the left, giving users sufficient information to know which account they are on, and personal details. This profile also does not disappear when scrolling down, to contribute to a more convenient product.
 
 <h1> Objectives </h1>
 
-• Reid will continue to implement a like feature, to satisfy our consumers, who have voiced their admiration for a like system, and will be disappointed and empty without one. He has the foundation for the user story but just needs to fix logic errors, and focus even more of his time. Although this user story is important, he will also spend equal time on other user stories/tasks to complete the objected 
+• Reid will continue to implement a like feature, to satisfy our consumers, who have voiced their admiration for a like system, and will be disappointed and empty without one. He has the foundation for the user story but just needs to fix logic errors, and focus even more of his time. Although this user story is important, he will also spend equal time on other user stories/tasks to comprehensively complete all objectives.
 
-• diff user story
+• Reid will begin work
 
 • Wiki, burndown
 
