@@ -10,12 +10,14 @@
 
 •The code has been debugged, but will most likely be error-heavy once we attempt to implement likes, so after this scrum, we must eliminate all errors in the code, to make sure they do not interfere with other added code. Small CSS changes, including the profile picture, username, bio, and registered email appearing on the left, giving users sufficient information to know which account they are on, and personal details. This profile also does not disappear when scrolling down, to contribute to a more convenient product.
 
-
-
-
 <h1> Objectives </h1>
+
+•
+
 
 
 <h1> Blocking Issues </h1>
 
 • Reid was absent during class today, (Othello Trip).
+
+<img src = https://i.postimg.cc/3x3MTP82/Screen-Shot-2019-05-22-at-5-18-55-PM.png>
