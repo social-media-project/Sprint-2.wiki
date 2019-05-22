@@ -16,8 +16,7 @@
 
 • The scrum wiki needs to be added to, with detailed accounts of the information discussed during the scrum, and a comprehensive overview of our progress and future goals. It will contain the necessary information for our peers to follow, combined with the burndown chart to obtain a glimpse of our progression throughout each successive scrum.
 
-• Troubleshooting
-
+• Nick and Reid will both need to troubleshoot and debug the code, by inspecting the console for any errors and then immediately fixing the syntax, logic, or run-time errors, to maximize our time, and prepare for the subsequent scrum to hit the ground running. By using this efficient debugging method, we are also making good use or time by not looking at the raw code on the IDE.
 
 
 <h1> Blocking Issues </h1>
