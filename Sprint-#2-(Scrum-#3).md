@@ -6,7 +6,9 @@
 
 • Reid is currently experimenting with a system to like tweets, as this feature is highly difficult to implement. He looks to receive support from his intellectually gifted peers, and Mr. Hoel to swiftly transcend the steep learning curve, and include this intriguing feature into our product. By not choosing to work alone, Reid has already done himself a favor, 
 
-• Wiki has been fully updated, with objectives and progress review from all previous scrums added, with highly detailed information included in each section. We do not want our peers to replicate our journey, but rather use it as a form of inspiration, with the borrowing of some ideas that will make an equally awesome product. However, our progress is mapped out 
+• Wiki has been fully updated, with objectives and progress review from all previous scrums added, with highly detailed information included in each section. We do not want our peers to replicate our journey, but rather use it as a form of inspiration, with the borrowing of some ideas that will make an equally awesome product. However, our progress can be recreated, but we recommend you experience your own journey while using the Agile SDLC.
+
+•The code has been debugged, but will most likely be error-heavy 
 
 
 
