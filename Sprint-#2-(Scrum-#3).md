@@ -12,7 +12,7 @@
 
 <h1> Objectives </h1>
 
-• Fix liking, 
+• Reid will continue to implement a like feature, to satisfy our consumers, who have voiced their admiration for a like system, and will be disappointed and empty without one. 
 
 • diff user story
 
