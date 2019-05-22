@@ -2,8 +2,11 @@
 
 <h1> Review of Progress </h1>
 
-• Reid has been working incessantly to filter out any vulgar language, by not allowing tweets
+• Reid has been working incessantly to filter out any vulgar language, by not allowing tweets to contain certain rude and inappropriate words. Once an individual has attempted to tweet something vulgar that might verbally harm another user, an alert box will come up, prohibiting that tweet from going public. The tweet module will close, and the user can try again, to come up with a kinder message with appropriate language. This user story also involves the filtering of a combination of words, if users try to use their guile to bypass the system.
 
+• Reid is currently experimenting with a system to like tweets, as this feature is highly difficult to implement. He looks to receive support from his intellectually gifted peers, and Mr. Hoel to swiftly transcend the steep learning curve, and include this intriguing feature into our product. By not choosing to work alone, Reid has already done himself a favor, 
+
+• Wiki has been fully updated, with objectives and progress review from all previous scrums added,  
 
 
 
