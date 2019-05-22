@@ -12,7 +12,13 @@
 
 <h1> Objectives </h1>
 
-•
+• Fix liking, 
+
+• diff user story
+
+• Wiki, burndown
+
+• CSS/ TROUBLESHOOT
 
 
 
