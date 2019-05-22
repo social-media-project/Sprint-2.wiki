@@ -14,7 +14,7 @@
 
 • Reid will continue to implement a like feature, to satisfy our consumers, who have voiced their admiration for a like system, and will be disappointed and empty without one. He has the foundation for the user story but just needs to fix logic errors, and focus even more of his time. Although this user story is important, he will also spend equal time on other user stories/tasks to comprehensively complete all objectives.
 
-• Reid will begin work
+• Reid will begin work on an extremely challenging user story, which gives users the ability to add friends/followers, 
 
 • Wiki, burndown
 
