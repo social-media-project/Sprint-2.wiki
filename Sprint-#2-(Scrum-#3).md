@@ -14,16 +14,18 @@
 
 • Reid will continue to implement a like feature, to satisfy our consumers, who have voiced their admiration for a like system, and will be disappointed and empty without one. He has the foundation for the user story but just needs to fix logic errors, and focus even more of his time. Although this user story is important, he will also spend equal time on other user stories/tasks to comprehensively complete all objectives.
 
-• Reid will begin work on an extremely challenging user story, which gives users the ability to add friends/followers, 
+• Reid will begin work on creating a new login page, which users will be directed to when they first join the website, or if they are an existing user. This login page will allow users to login with Google authentication, and start posting immediately. It also makes sure any user who posts will be linked to a Gmail account, and any suspicious activity can be monitored. 
 
 • Wiki, burndown
 
-• CSS/ TROUBLESHOOT
+• CSS
+
+• Troubleshoot
 
 
 
 <h1> Blocking Issues </h1>
 
-• Reid was absent during class today, (Othello Trip).
+• Reid was absent during class today, (Othello Trip). (Fixed as a make-up scrum was conducted the next class, for those who were not there.)
 
 <img src = https://i.postimg.cc/3x3MTP82/Screen-Shot-2019-05-22-at-5-18-55-PM.png>
