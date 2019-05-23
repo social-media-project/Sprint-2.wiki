@@ -2,7 +2,7 @@
 
 User Story #1: As a very social person, I need a messaging function, so that I can easily communicate with someone else quickly and efficiently while browsing the social media website. As the name suggests, this is a "social," media website, so having the ability to interact with other users will be essential in guaranteeing its overall success and ease of use.
 
-User Story #2: As a private person, I need the ability for only certain people to view my profile, tweets, and photos, to maintain a life only known to those close to me, so that I can keep certain information known to only those in my inner circle, and not the general public.
+User Story #2: As a new user, I need a login screen to make it easier to become introduced to the social media website, catering to new and existing users, so I can become a member in a matter of seconds or login quickly.
 
 User Story #3: As a news reporter, I need a "What's Trending," section to keep up to date with current events, so I can be punctual when reporting the news. This section would also inspire people to spread awareness about a certain topic, or make an issue increasingly more prevalent in multiple communities, as a form of social media, it's a success can be judged on its ability for information to spread effectively.
 
