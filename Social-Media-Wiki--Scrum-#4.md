@@ -14,6 +14,14 @@
 
 • Continue working on likes, and implementing the correct code to like your posts, but also to like others, a
 
+• Most Liked page
+
+• Wiki, burndown
+
+• CSS
+
 <h1> Blocking Issues </h1>
+
+• Syntax error, login page was not working with missing bracket
 
 <img src = https://i.postimg.cc/wTphcpJB/Screen-Shot-2019-05-25-at-4-13-52-PM.png>
