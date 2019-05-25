@@ -12,7 +12,7 @@
 
 <h1> Objectives </h1>
 
-• Complete User Story
+• Continue working on likes, and implementing the correct code to like your posts, but also to like others, a
 
 <h1> Blocking Issues </h1>
 
