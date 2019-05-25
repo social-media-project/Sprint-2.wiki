@@ -16,11 +16,11 @@
 
 • Reid will begin work on creating a new login page, which users will be directed to when they first join the website, or if they are an existing user. This login page will allow users to login with Google authentication, and start posting immediately. It also makes sure any user who posts will be linked to a Gmail account, and any suspicious activity can be monitored. 
 
-• Wiki, burndown
+• Finish Wiki Content, ensuring the steps taken can be replicated, with detail concerning the objectives and user stories completed since the last scrum. The scrum wiki will be useful in tracking our progress, and also allows our peers to see how we made efficient use of our time and resources to make our website feature-rich with the wiki covering our teamwork, and communication. The burndown chart should also be updated, to contribute to the idea of helping our peers.  
 
-• CSS
+• Small CSS details such as adding a favicon on the tab, and redesigning the overall layout and color scheme to have an aesthetically pleasing website, and add to our feature-rich website. The CSS will compliment the website well and will add to our website usability, and in essence, create a better ambiance. 
 
-• Troubleshoot
+• Troubleshoot the code, preventing critical blocking issues and the addition of user stories. Both group members will work on this objective, to not waste any time in the limited time to create our minimum viable product v2. We hope to eliminate any errors, so that any incorrect code will not interfere with any added code, and disrupt our workflow.
 
 
 
