@@ -8,17 +8,21 @@
 
 • All scrum content including the wiki and burndown chart has been completed, with previous worked logged so our peers are able to recreate our process, and create a similar product thanks to the detail found in our scrum wiki, and burndown chart. This, along with our sprint retrospective, will aid our peers in learning from our experiences, and maybe create a superior product.
 
-• The CSS work described in the previous scrum has been implemented/completed, giving the website more pleasant user experience, and encouraging them to spend more time exploring the features, and overall providing a great environement for our target audience, who expect a modern, aesthetically pleasing website.
+• The CSS work described in the previous scrum has been implemented/completed, giving the website more pleasant user experience, and encouraging them to spend more time exploring the features, and overall providing a great environment for our target audience, who expect a modern, aesthetically pleasing website.
 
 <h1> Objectives </h1>
 
-•
+• Our future objectives
+
+• In terms of our scrum wiki, and burndown chart, our burndown chart is almost complete, with a projected completion of user stories added to the graph. The scrum wiki is also up to date, with our progress, including objectives and review of overall progress across all previous scrums completed thoroughly. 
+
+• CSS
 
 
 
 
 <h1> Blocking Issues </h1>
 
+• No known blocking issues.
 
-
-<img src = >
+<img src = https://i.postimg.cc/fWdM4jnr/Screen-Shot-2019-05-26-at-10-58-32-PM.png>
