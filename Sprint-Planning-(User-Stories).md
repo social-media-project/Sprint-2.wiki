@@ -6,7 +6,7 @@ User Story #1: As a very social person, I need a messaging function, so that I c
 
 User Story #3: As a news reporter, I need a "Most Liked" section to keep up to date with the most liked tweets, so I can be aware of which news story will receive the most views and attention, and can appeal to more of my audience.
 
-User Story #4: As someone who loves keeping up to date with my friends' newest posts, I need a system which orders posts in chronological order by date and time, so that whenever I refresh my page it updates with the latest post, and I will never feel left out or unwanted again.
+-User Story #4: As a developer of a website, I need the comments regarding the website's performance listed in order of most recently posted, so that I can address their feedback, and make improvements, and continue this cycle so that I can achieve a perfect flawless product.
 
 User Story #5: As a person who is interested in business opportunities including internships and full-time jobs, I need to have the ability to view a customized profile regarding information about each user, so that I can build new and everlasting relationships online, and hopefully gain the necessary skills and tools to significantly benefit my future. This involves creating sections, or tabs of information about each user.
 
