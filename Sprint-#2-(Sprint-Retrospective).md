@@ -9,4 +9,4 @@
 
 <h2> Jettison </h2>
 
-• Productivity, with completing user stories. We stil had three user stories left to compelte by the end of the Sprint. Although they were very complex and required immense skill and phenomenal coding ability, it would have been nice to complete more user stories, and made our product better, with messaging 
+• Troubleshooting the code more is definitely something we should have done, often times our code had one or two errors that were blocking issues, and therefore we were forced to fix to progress further and limited the amount of time we had to complete more user stories. While we did complete many user stories, it would have been ideal to complete the remaining three, to strengthen our product, and make it a great competitor for other social media websites.
