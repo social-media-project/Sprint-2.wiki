@@ -12,16 +12,16 @@
 
 <h1> Objectives </h1>
 
-• Continue working on likes, and implementing the correct code to like your posts, but also to like others, a
+• Continue working on likes, and implementing the correct code to like your posts, but also to like others and show your admiration for quality tweets. Reid hopes to complete this user story by the start of scrum #5, and have it fully functional to work on more user stories. Reid will work with other groups in completing this user story, to fully maximize his resources, and work efficiently to move onto other rigorous features.
 
-• Most Liked page
+• Work on a "Most Liked" page, to quickly communicate to users about the most liked tweets, to show what is popular or thought-provoking on the website at a certain time. This is difficult to implement, so it might not be completed with the time we have left. This would be a great feature to have, and contribute to the uniqueness of our product. 
 
-• Wiki, burndown
+• As always, finish the wiki content, maintaining a level of consistency when explaining the process and steps leading up to our solution, or product, to provide students with a method of communication, while remaining somewhat private. The burndown chart has also been updated, with over two-thirds of our user stories completed with two scrums left in our final sprint. 
 
-• CSS
+• Some CSS components 
 
 <h1> Blocking Issues </h1>
 
-• Syntax error, login page was not working with missing bracket
+• Syntax error, login page was not working with missing bracket, (Fixed).
 
 <img src = https://i.postimg.cc/wTphcpJB/Screen-Shot-2019-05-25-at-4-13-52-PM.png>
