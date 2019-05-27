@@ -2,23 +2,23 @@
 
 User Story #1: As a very social person, I need a messaging function, so that I can easily communicate with someone else quickly and efficiently while browsing the social media website. As the name suggests, this is a "social," media website, so having the ability to interact with other users will be essential in guaranteeing its overall success and ease of use.
 
--User Story #2: As a new user, I need a login screen to make it easier to become introduced to the social media website, catering to new and existing users, so I can become a member in a matter of seconds or login quickly.
+User Story #2: As a new user, I need a login screen to make it easier to become introduced to the social media website, catering to new and existing users, so I can become a member in a matter of seconds or login quickly.
 
 User Story #3: As a news reporter, I need a "Most Liked" section to keep up to date with the most liked tweets, so I can be aware of which news story will receive the most views and attention, and can appeal to more of my audience.
 
--User Story #4: As a developer of a website, I need the comments regarding the website's performance listed in order of most recently posted, so that I can address their feedback, and make improvements, and continue this cycle so that I can achieve a perfect flawless product.
+User Story #4: As a developer of a website, I need the comments regarding the website's performance listed in order of most recently posted, so that I can address their feedback, and make improvements, and continue this cycle so that I can achieve a perfect flawless product.
 
 User Story #5: As a person who is interested in business opportunities including internships and full-time jobs, I need to have the ability to view a customized profile regarding information about each user, so that I can build new and everlasting relationships online, and hopefully gain the necessary skills and tools to significantly benefit my future. This involves creating sections, or tabs of information about each user.
 
--User Story #6: As a basketball fan, I need the ability to change my profile picture, so that I can show my appreciation for different teams, depending on which one has the best overall win record.
+User Story #6: As a basketball fan, I need the ability to change my profile picture, so that I can show my appreciation for different teams, depending on which one has the best overall win record.
 
--User Story #7: As a very kind individual, I need the ability to like someone's tweet to wholeheartedly display my admiration and appreciation for a tweet so the person knows that the content they tweet is valuable and indispensable. 
+User Story #7: As a very kind individual, I need the ability to like someone's tweet to wholeheartedly display my admiration and appreciation for a tweet so the person knows that the content they tweet is valuable and indispensable. 
 
--User Story #8: As an indecisive individual, I need the ability to change my username, so the name which is related to my tweets differs according to my thoughts and feelings, so I can passionately express my goals and focuses in life. This would also be useful to protect my privacy, and potentially not use my real name.
+User Story #8: As an indecisive individual, I need the ability to change my username, so the name which is related to my tweets differs according to my thoughts and feelings, so I can passionately express my goals and focuses in life. This would also be useful to protect my privacy, and potentially not use my real name.
 
--User Story #9: As an attention loving person, I need the ability to not only have, but change a biography, to let other users know my affiliations, and current social status.
+User Story #9: As an attention loving person, I need the ability to not only have, but change a biography, to let other users know my affiliations, and current social status.
 
--User Story #10: As a child whose parents are extremely protective, I need to ensure them that any vulgar language is not being used on the social media website, so it does not have a bad influence on me, and result in not being able to use the website.
+User Story #10: As a child whose parents are extremely protective, I need to ensure them that any vulgar language is not being used on the social media website, so it does not have a bad influence on me, and result in not being able to use the website.
  
 
 
