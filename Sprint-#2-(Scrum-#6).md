@@ -16,4 +16,12 @@
 
 • No blocking issues were found.
 
+<h2> Burndown Chart </h2>
+
+<img src = https://i.postimg.cc/WpFdfk19/Screen-Shot-2019-05-26-at-11-53-35-PM.png>
+
+<h2> Projected Burndown Chart </h2>
+
+<img src = https://i.postimg.cc/HkGsNZhn/Screen-Shot-2019-05-26-at-11-54-08-PM.png>
+
 <img src = https://i.postimg.cc/VvjHkNm3/Screen-Shot-2019-05-26-at-11-45-03-PM.png>
