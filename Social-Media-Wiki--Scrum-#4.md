@@ -14,11 +14,11 @@
 
 • Continue working on likes, and implementing the correct code to like your posts, but also to like others and show your admiration for quality tweets. Reid hopes to complete this user story by the start of scrum #5, and have it fully functional to work on more user stories. Reid will work with other groups in completing this user story, to fully maximize his resources, and work efficiently to move onto other rigorous features.
 
-• Work on a "Most Liked" page, to quickly communicate to users about the most liked tweets, to show what is popular or thought-provoking on the website at a certain time. This is difficult to implement, so it might not be completed with the time we have left. This would be a great feature to have, and contribute to the uniqueness of our product. 
+• Work on a "Most Liked" page, to quickly communicate to users about the most liked tweets, to show what is popular or thought-provoking on the website at a certain time. This is difficult to implement, so it might not be completed with the time we have left. This would be a great feature to have, and contribute to the uniqueness of our product. We will only include the feature if it is comprehensively finished, and will not submit a product that is subpar. 
 
 • As always, finish the wiki content, maintaining a level of consistency when explaining the process and steps leading up to our solution, or product, to provide students with a method of communication, while remaining somewhat private. The burndown chart has also been updated, with over two-thirds of our user stories completed with two scrums left in our final sprint. 
 
-• Some CSS components 
+• Some CSS components that need to be completed/worked on are a variety of different button effects, and small border changes, with separating of tweets and different modules needing to be implemented as well/
 
 <h1> Blocking Issues </h1>
 
