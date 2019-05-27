@@ -4,7 +4,7 @@ User Story #1: As a very social person, I need a messaging function, so that I c
 
 -User Story #2: As a new user, I need a login screen to make it easier to become introduced to the social media website, catering to new and existing users, so I can become a member in a matter of seconds or login quickly.
 
-User Story #3: As a news reporter, I need a "What's Trending," section to keep up to date with current events, so I can be punctual when reporting the news. This section would also inspire people to spread awareness about a certain topic, or make an issue increasingly more prevalent in multiple communities, as a form of social media, it's a success can be judged on its ability for information to spread effectively.
+User Story #3: As a news reporter, I need a "Most Liked" section to keep up to date with the most liked tweets, so I can be aware of which news story will receive the most views and attention, and can appeal to more of my audience.
 
 User Story #4: As someone who loves keeping up to date with my friends' newest posts, I need a system which orders posts in chronological order by date and time, so that whenever I refresh my page it updates with the latest post, and I will never feel left out or unwanted again.
 
