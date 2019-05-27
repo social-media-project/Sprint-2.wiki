@@ -12,11 +12,11 @@
 
 <h1> Objectives </h1>
 
-• Our future objectives
+• With only one scrum left, we have decided the time remaining would also be sufficient for work on two user stories, continuing on a "Most Liked" page, 
 
 • In terms of our scrum wiki, and burndown chart, our burndown chart is almost complete, with a projected completion of user stories added to the graph. The scrum wiki is also up to date, with our progress, including objectives and review of overall progress across all previous scrums completed thoroughly. 
 
-• CSS
+• CSS has been updated, with great tweet layout and changes to the login screen complimenting the many features of our product. The site consists of a blue and white color scheme, with rounded edges on all posts, and wonderfully styled buttons and hover effects. In addition, we hope to update our login screen further and contribute to our different website pages, including the about and bio pages.
 
 
 
