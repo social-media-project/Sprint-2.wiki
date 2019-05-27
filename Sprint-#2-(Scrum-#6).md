@@ -4,7 +4,7 @@
 
 • The most liked page is still a work in progress, and will not be displayed during the presentation. However, the chronological comments have been implemented, and are ready to be presented. This will allow developers to monitor feedback once they've made an improvement, to test if a problem has been fixed for the public users. This will also benefit the developers through suggestions left by experienced users, who will have helpful tips on the next steps for this product.
 
-• Scrum wiki content has been completed with only a few minor additions needed. Burndown chart fully up to date with the completed user stories. CSS components have also been implemented, with an overall
+• Scrum wiki content has been completed with only a few minor additions needed. Burndown chart fully up to date with the completed user stories. CSS components have also been implemented, with an overall warm welcoming ambiance surrounding the website thanks to our hard-work.
 
 <h1> Objectives </h1>
 
